@@ -1,12 +1,13 @@
-<h1 align="center">Ronald Martins</h1>
-
 <p align="center">
-  <a href="https://github.com/ronaldmartinsx">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Engenharia+de+dados%2C+de+Manaus+(AM);Do+dado+cru+%C3%A0+pergunta+que+o+diretor+faz+na+reuni%C3%A3o;Lakehouse%2C+pipeline+testado+e+painel+que+responde" alt="Engenharia de dados, de Manaus (AM)">
-  </a>
+  <img src="assets/banner.png" width="100%" alt="Ronald Martins. Engenharia de dados: do problema ao pipeline, ao modelo, ao painel e à IA. Databricks, Microsoft Fabric, AWS, Python, SQL.">
 </p>
 
 <p align="center">
+  <b>Do dado cru à pergunta que o diretor faz na reunião.</b>
+</p>
+
+<p align="center">
+  <a href="https://rmartinsdev.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0C1620?style=flat-square" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/ronaldmartinsx/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ronald.martinss11@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
   <a href="https://dashboard-financeiro-rdev.streamlit.app"><img src="https://img.shields.io/badge/Painel%20no%20ar-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Painel no ar"></a>
