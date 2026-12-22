@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/ronaldmartinsx">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Engenharia+de+dados%2C+de+Manaus+(AM);Pipelines+na+AWS%2C+Databricks+e+Microsoft+Fabric;SQL%2C+Python+e+PySpark+no+dia+a+dia;Modelagem%2C+qualidade+de+dado+e+visualiza%C3%A7%C3%A3o;IA+aplicada+a+dados%3A+RAG+e+agentes" alt="Engenharia de dados, de Manaus (AM)">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Engenharia+de+dados%2C+de+Manaus+(AM);Modelagem%2C+qualidade+de+dado+e+visualiza%C3%A7%C3%A3o;Problema%2C+pipeline%2C+modelo%2C+painel+e+IA" alt="Engenharia de dados, de Manaus (AM)">
   </a>
 </p>
 
