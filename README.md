@@ -2,24 +2,25 @@
 
 <p align="center">
   <a href="https://github.com/ronaldmartinsx">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Engenharia+de+dados%2C+de+Manaus+(AM);Do+dado+cru+%C3%A0+pergunta+que+o+diretor+faz+na+reuni%C3%A3o;Lakehouse%2C+pipeline+testado+e+painel+que+responde" alt="Engenharia de dados, de Manaus (AM)">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Engenharia+de+dados%2C+de+Manaus+(AM);Pipelines+na+AWS%2C+Databricks+e+Microsoft+Fabric;SQL%2C+Python+e+PySpark+no+dia+a+dia;Modelagem%2C+qualidade+de+dado+e+visualiza%C3%A7%C3%A3o;IA+aplicada+a+dados%3A+RAG+e+agentes" alt="Engenharia de dados, de Manaus (AM)">
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ronaldmartinsx/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ronald.martinss11@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <a href="https://dashboard-financeiro-rdev.streamlit.app"><img src="https://img.shields.io/badge/Painel%20no%20ar-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Painel no ar"></a>
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiMmMwODgyYjUtNjYxOS00MjlkLTg3ZTctNGNlZTQ0MDU1ZjE1IiwidCI6IjJhNWJlYTI4LWFkNmItNDYxNi05ZjBkLWFmN2U5M2U5MDQyZCJ9"><img src="https://img.shields.io/badge/Painel%20no%20Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Painel no Power BI"></a>
+  <a href="https://dashboard-financeiro-rdev.streamlit.app"><img src="https://img.shields.io/badge/Painel%20no%20Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Painel no Streamlit"></a>
   <img src="https://img.shields.io/badge/Manaus,%20AM-1F6FEB?style=flat-square&logo=googlemaps&logoColor=white" alt="Manaus, AM">
 </p>
 
-Engenharia de dados de ponta a ponta: ingestão que roda sozinha, arquitetura medalhão com qualidade de dado declarada, camada semântica testada no CI e o painel que a diretoria abre na segunda de manhã. Os projetos abaixo são onde isso está escrito e rodando.
+Engenharia de dados de ponta a ponta: ingestão que roda sozinha, arquitetura medalhão com qualidade de dado declarada, camada semântica testada no CI, o painel que a diretoria abre na segunda de manhã e, quando o caso pede, previsão e agente em cima da mesma base. Os projetos abaixo são onde isso está escrito e rodando.
 
 ### 🚀 Projetos
 
 | | Projeto | O que é | Stack |
 |:--:|---|---|---|
-| 🚕 | **[rideshare-marketplace-intelligence](https://github.com/ronaldmartinsx/rideshare-marketplace-intelligence)** | Lakehouse sobre as corridas de aplicativo de Nova York (TLC + clima), com ingestão automatizada, ADRs e contratos de schema. Em construção, fase 2. | AWS (S3, Glue, Athena, Iceberg), dbt, Airflow, Terraform, Power BI |
+| 🚕 | **[rideshare-marketplace-intelligence](https://github.com/ronaldmartinsx/rideshare-marketplace-intelligence)** | Lakehouse na AWS com **695 milhões de corridas** de Uber e Lyft em Nova York. Em cima dele: [painel público no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMmMwODgyYjUtNjYxOS00MjlkLTg3ZTctNGNlZTQ0MDU1ZjE1IiwidCI6IjJhNWJlYTI4LWFkNmItNDYxNi05ZjBkLWFmN2U5M2U5MDQyZCJ9), [agente que responde pergunta em português](https://agente-rideshare.streamlit.app) e previsão de demanda conferida contra o mês seguinte (errou 2,43%). 29 ADRs, 109 testes de dbt e 388 testes no CI. | AWS (S3, Glue, Athena, Iceberg), dbt, Airflow, Terraform, LightGBM, Power BI |
 | 🛒 | **[ecommerce-databricks](https://github.com/ronaldmartinsx/ecommerce-databricks)** | Pipeline de e-commerce da ingestão ao agente em português: medalhão no Unity Catalog, 22 testes que deixam o Job vermelho, um dashboard por diretoria e Genie. Tudo como Asset Bundle, `dev` e `prod`, serverless. | Databricks, Lakeflow, PySpark, Unity Catalog, AI/BI Genie |
 | 💰 | **[dashboard-financeiro-frotas](https://github.com/ronaldmartinsx/dashboard-financeiro-frotas)** | Cinco páginas, uma pergunta de negócio por tela, sobre uma camada semântica com **116 verificações** no CI. A análise achou o que não estava no briefing: a crise é de crédito, não de receita. [Painel no ar.](https://dashboard-financeiro-rdev.streamlit.app) | Streamlit, Parquet, pandas, GitHub Actions |
 | 🤖 | **[rag-production](https://github.com/ronaldmartinsx/rag-production)** | RAG em produção: ingestão, avaliação e serviço, do módulo de IA da trilha Jornada de Dados. | Python, LLM, RAG |
